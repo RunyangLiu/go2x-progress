@@ -294,8 +294,8 @@
   ],
   "recentCommits": [],
   "quality": {
-    "status": "success",
-    "url": "https://github.com/RunyangLiu/go2x-progress/actions/runs/46875278977"
+    "status": "failure",
+    "url": "https://github.com/RunyangLiu/go2x-progress/actions/runs/47144253164"
   },
   "automation": {
     "issueSource": "https://github.com/RunyangLiu/go2x-progress/issues",
